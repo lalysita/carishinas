@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Fondo amarillo (mitad superior) -->
+    <path
+        android:fillColor="#FFDD00"
+        android:pathData="M0,0 L108,0 L108,54 L0,54 Z" />
+    
+    <!-- Franja azul -->
+    <path
+        android:fillColor="#0072CE"
+        android:pathData="M0,54 L108,54 L108,81 L0,81 Z" />
+    
+    <!-- Franja roja -->
+    <path
+        android:fillColor="#CE1126"
+        android:pathData="M0,81 L108,81 L108,108 L0,108 Z" />
+        
+</vector>

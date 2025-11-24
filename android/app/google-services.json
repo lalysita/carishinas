@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "478840876778",
+    "project_id": "carishinas-e6c1f",
+    "storage_bucket": "carishinas-e6c1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478840876778:android:f0c8119a83776404603193",
+        "android_client_info": {
+          "package_name": "com.example.carishinas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "478840876778-in1gijabaq37al8i8ke8i7uaqoku1eru.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM6VvEtlXqo66pilXlLiVIy7EfTWMMdLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "478840876778-in1gijabaq37al8i8ke8i7uaqoku1eru.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
